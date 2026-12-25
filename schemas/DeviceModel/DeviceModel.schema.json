@@ -6,12 +6,12 @@
   "properties": {
     "id": {
       "type": "string",
-      "description": "この項目はNGSI V2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた設備IDは変更する事はできません。\nNGSI-LDの仕様に合わせ、次の形式の識別子とします。”urn:ngsi-ld:DeviceModel:”<一意となる文字列>。一意となる文字列は、[識別子](https://ppp-database.org/standards/identifier/)として使って良い文字に限られます、例えば国名コードとメーカの法人番号の後にハイフンを挟んで型番を並べたものなど。",
+      "description": "この項目はNGSI v2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた設備IDは変更する事はできません。\nNGSI-LDの仕様に合わせ、次の形式の識別子とします。”urn:ngsi-ld:DeviceModel:”<一意となる文字列>。一意となる文字列は、[識別子](https://ppp-database.org/standards/identifier/)として使って良い文字に限られます、例えば国名コードとメーカの法人番号の後にハイフンを挟んで型番を並べたものなど。",
       "title": "機種ID"
     },
     "type": {
       "const": "DeviceModel",
-      "description": "必ず”DeviceModel”の文字列でなくてはならない決まりです。NGSI V2に準拠しない場合は不要です。"
+      "description": "必ず”DeviceModel”の文字列でなくてはならない決まりです。NGSI v2に準拠しない場合は不要です。"
     },
     "alternateName": {
       "$ref": "../CommonParts.schema.json#/$defs/TextAttribute",

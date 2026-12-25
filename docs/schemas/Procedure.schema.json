@@ -12,13 +12,13 @@
     "id": {
       "type": "string",
       "pattern": "^urn:ngsi-ld:Procedure:.*",
-      "description": "測定や確認などを行う観測手順を一意に識別する識別子です。この項目はNGSI V2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。\nNGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:Procedure:”<一意となる文字列>\n<一意となる文字列>は一意となる文字列であれば何でも構いませんが、本項目値全体でurnの規格に合致する必要があります。",
+      "description": "測定や確認などを行う観測手順を一意に識別する識別子です。この項目はNGSI v2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。\nNGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:Procedure:”<一意となる文字列>\n<一意となる文字列>は一意となる文字列であれば何でも構いませんが、本項目値全体でurnの規格に合致する必要があります。",
       "title": "手順ID"
     },
     "type": {
       "type": "string",
       "const": "Procedure",
-      "description": "必ず“Procedure”の文字列でなくてはならない決まりです。NGSI V2に準拠しない場合は不要です。"
+      "description": "必ず“Procedure”の文字列でなくてはならない決まりです。NGSI v2に準拠しない場合は不要です。"
     },
     "name": {
       "type": "object",

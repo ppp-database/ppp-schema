@@ -6,12 +6,12 @@
   "properties": {
     "id": {
       "type": "string",
-      "description": "この項目はNGSI V2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。NGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:Report:”<一意となる文字列>\n事業者が交代しても一意となる様な工夫が必要です。",
+      "description": "この項目はNGSI v2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。NGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:Report:”<一意となる文字列>\n事業者が交代しても一意となる様な工夫が必要です。",
       "title": "報告ID"
     },
     "type": {
       "const": "Report",
-      "description": "必ず“Report”の文字列でなくてはならない決まりです。NGSI V2に準拠しない場合は不要です。"
+      "description": "必ず“Report”の文字列でなくてはならない決まりです。NGSI v2に準拠しない場合は不要です。"
     },
     "timestamp": {
       "type": "object",
@@ -271,7 +271,7 @@
         "value"
       ],
       "title": "案件ID",
-      "description": "本報告が関係する「案件」へのリンク。複数の案件がある場合はリストで登録する。検査の結果不具合が見つからなかった場合にも本データモデルを登録するかどうかは運用に依存するが、登録する場合は本Attributeを設定しないか、不具合現象(phenomenonのcategory)に“良好”を登録した案件 (Complaint) をリンクする。「報告」と「案件」の関係の例については、[包括施設管理における使い方(6/7)](https://ppp-database.org/howtouse/tutorial2-6/)も参考にしてください。"
+      "description": "本報告が関係する「案件」へのリンク。複数の案件がある場合はリストで登録する。検査の結果不具合が見つからなかった場合にも本データモデルを登録するかどうかは運用に依存するが、登録する場合は本Attributeを設定しないか、不具合現象(phenomenonのcategory)に“良好”を登録した案件 (Complaint) をリンクする。「報告」と「案件」の関係の例については、[案件と報告の登録](https://ppp-database.org/howtouse/tutorial2-11/)も参考にしてください。"
     },
     "equipment": {
       "type": "object",

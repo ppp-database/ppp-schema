@@ -7,11 +7,11 @@
     "id": {
       "type": "string",
       "title": "統計ID",
-      "description": "この項目はNGSI V2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。NGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:FacilityStatistics:”<一意となる文字列>\n一意となる文字列は何でも構いませんが、重複しない様にルールを定める必要があります"
+      "description": "この項目はNGSI v2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。NGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:FacilityStatistics:”<一意となる文字列>\n一意となる文字列は何でも構いませんが、重複しない様にルールを定める必要があります"
     },
     "type": {
       "const": "FacilityStatistics",
-      "description": "必ず“FacilityStatistics”の文字列でなくてはならない決まりです。NGSI V2に準拠しない場合は不要です。"
+      "description": "必ず“FacilityStatistics”の文字列でなくてはならない決まりです。NGSI v2に準拠しない場合は不要です。"
     },
     "startDateOfPeriod": {
       "$ref": "../CommonParts.schema.json#/$defs/DateAttribute",

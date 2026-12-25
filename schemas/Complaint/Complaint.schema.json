@@ -6,12 +6,12 @@
   "properties": {
     "id": {
       "type": "string",
-      "description": "この項目はNGSI V2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。\nNGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:Complaint:”<一意となる番号>\n一意となる番号は事業者が交代しても一意となる様な運用が必要です。",
+      "description": "この項目はNGSI v2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。\nNGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:Complaint:”<一意となる番号>\n一意となる番号は事業者が交代しても一意となる様な運用が必要です。",
       "title": "案件ID"
     },
     "type": {
       "const": "Complaint",
-      "description": "必ず“Complaint”の文字列でなくてはならない決まりです。NGSI V2に準拠しない場合は不要です。"
+      "description": "必ず“Complaint”の文字列でなくてはならない決まりです。NGSI v2に準拠しない場合は不要です。"
     },
     "phenomenon": {
       "type": "object",
@@ -242,7 +242,7 @@
         "type",
         "value"
       ],
-      "description": "不具合を発生させた原因。原因は「処置計画(repairPlan)」に記載する修繕の内容に対応したものである必要がある。修繕が完了し承認を得た後に現象が再発した場合は新たに「報告」や「案件」の登録を検討します。尚、「報告」や「案件」の登録例については[包括施設管理における使い方 (6/7)](https://ppp-database.org/howtouse/tutorial2-6/)もご覧ください。",
+      "description": "不具合を発生させた原因。原因は「処置計画(repairPlan)」に記載する修繕の内容に対応したものである必要がある。修繕が完了し承認を得た後に現象が再発した場合は新たに「報告」や「案件」の登録を検討します。尚、「報告」や「案件」の登録例については[案件と報告の登録](https://ppp-database.org/howtouse/tutorial2-11/)もご覧ください。",
       "title": "原因"
     },
     "severityMark": {

@@ -11,7 +11,7 @@
     },
     "type": {
       "const": "Department",
-      "description": "NGSI V2およびNGSI-LDの仕様にあわせ、必ず”Department”の文字列を登録します"
+      "description": "NGSI v2およびNGSI-LDの仕様にあわせ、必ず”Department”の文字列を登録します"
     },
     "name": {
       "$ref": "../CommonParts.schema.json#/$defs/TextAttribute",

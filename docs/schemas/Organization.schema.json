@@ -12,7 +12,7 @@
     },
     "type": {
       "const": "Organization",
-      "description": "NGSI V2およびNGSI-LDの仕様にあわせ、必ず”Organization”の文字列を登録します"
+      "description": "NGSI v2およびNGSI-LDの仕様にあわせ、必ず”Organization”の文字列を登録します"
     },
     "identificationGroup": {
       "title": "ID情報",

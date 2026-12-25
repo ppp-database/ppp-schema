@@ -13,14 +13,14 @@
       "id",
       "[Id](https://ppp-database.org/spec/parts/id/)",
       "1",
-      "この項目はNGSI V2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。NGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:FacilityStatistics:”<一意となる文字列>\n一意となる文字列は何でも構いませんが、重複しない様にルールを定める必要があります"
+      "この項目はNGSI v2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた案件IDは変更する事はできません。NGSI-LDの仕様に合わせ、次の形式の識別子とします。\n　“urn:ngsi-ld:FacilityStatistics:”<一意となる文字列>\n一意となる文字列は何でも構いませんが、重複しない様にルールを定める必要があります"
     ],
     [
       "-",
       "type",
       "Text",
       "1",
-      "必ず“FacilityStatistics”の文字列でなくてはならない決まりです。NGSI V2に準拠しない場合は不要です。"
+      "必ず“FacilityStatistics”の文字列でなくてはならない決まりです。NGSI v2に準拠しない場合は不要です。"
     ],
     [
       "集計期間開始日",

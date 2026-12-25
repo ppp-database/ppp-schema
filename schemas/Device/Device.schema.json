@@ -6,12 +6,12 @@
   "properties": {
     "id": {
       "type": "string",
-      "description": "この項目はNGSI V2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた設備IDは変更する事はできません。また、設備を入れ替えた場合は設備IDは再度附番しなおして、別の識別子に変更する必要があります。これは、過去のデータを保存するためのルールです。\nNGSI-LDの仕様に合わせ、次の形式とします。“urn:ngsi-ld:Device:”<一意となる文字列>。一意となる文字列は何でもよいが、[識別子](https://ppp-database.org/standards/identifier/)として使って良い文字に限られます。例えば<国名コード><メーカの法人番号>-<型番>-<シリアルナンバー>などです",
+      "description": "この項目はNGSI v2仕様における[主キー](https://ppp-database.org/howtouse/terms-2/#主キー)ですので、一旦割り当てた設備IDは変更する事はできません。また、設備を入れ替えた場合は設備IDは再度附番しなおして、別の識別子に変更する必要があります。これは、過去のデータを保存するためのルールです。\nNGSI-LDの仕様に合わせ、次の形式とします。“urn:ngsi-ld:Device:”<一意となる文字列>。一意となる文字列は何でもよいが、[識別子](https://ppp-database.org/standards/identifier/)として使って良い文字に限られます。例えば<国名コード><メーカの法人番号>-<型番>-<シリアルナンバー>などです",
       "title": "設備ID"
     },
     "type": {
       "const": "Device",
-      "description": "必ず“Device”の文字列でなくてはならない決まりです。NGSI V2に準拠しない場合は不要です。"
+      "description": "必ず“Device”の文字列でなくてはならない決まりです。NGSI v2に準拠しない場合は不要です。"
     },
     "areaServed": {
       "$ref": "../CommonParts.schema.json#/$defs/TextAttribute",
@@ -19,16 +19,35 @@
       "description": "設備の提供領域を登録します。例えば照明機器や空調機器であれば“図書室”や“職員室”などと記載します。不具合時に影響を受ける場所です"
     },
     "category": {
-      "allOf": [
-        { "$ref": "../CommonParts.schema.json#/$defs/TextAttribute" },
+      "oneOf": [
         {
+          "type": "object",
           "properties": {
-            "value": { "$ref": "../../enums/BuildingComponent.schema.json#/$defs/BuildingComponentEnum" }
-          }
+            "type": { "const": "Text" },
+            "value": { "type": "string", "$ref": "../../enums/BuildingComponent.schema.json#/$defs/BuildingComponentEnum" }
+          },
+          "required": ["type", "value"],
+          "additionalProperties": false,
+          "description": "設備の種別です。列挙型項目であり、用語の定義は「[施設の部位(BuildingComponent)](https://ppp-database.org/spec/enum/BuildingComponent/)」を参照してください。本Attributeは「[機種(DeviceModel)](https://ppp-database.org/spec/datamodel/DeviceModel/)」と重複しています。「機種(DeviceModel)」をリンクする場合には、この項目の登録は不要です。"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": { "const": "Array" },
+            "value": {
+              "type": "array",
+              "items": { "type": "string" },
+              "minItems": 2,
+              "maxItems": 2,
+              "contains": { "$ref": "../../enums/BuildingComponent.schema.json#/$defs/BuildingComponentEnum" }
+            }
+          },
+          "required": ["type", "value"],
+          "additionalProperties": false,
+          "description": "設備の種別の用語が階層化している場合、高位の階層から順番に2階層をリストで登録します。"
         }
       ],
-      "title": "設備種別",
-      "description": "設備の種別です。列挙型項目であり、用語の定義は「[施設の部位(BuildingComponent)](https://ppp-database.org/spec/enum/BuildingComponent/)」を参照してください。本Attributeは「[機種(DeviceModel)](https://ppp-database.org/spec/datamodel/DeviceModel/)」と重複しています。「機種(DeviceModel)」をリンクする場合には、この項目の登録は不要です。"
+      "title": "設備種別"
     },
     "controlledAsset": {
       "$ref": "../CommonParts.schema.json#/$defs/ArrayAttributeText",
@@ -63,6 +82,16 @@
       "$ref": "../CommonParts.schema.json#/$defs/TextAttribute",
       "title": "説明",
       "description": "設備情報として公開可能な詳細情報です。"
+    },
+    "displayLocation": {
+      "$ref": "../CommonParts.schema.json#/$defs/TextAttribute",
+      "title": "表示位置",
+      "description": "センサーなどの表示機能がある設備で、表示機能が設置してある場所です。設置場所と表示場所が異なる場合があります。例えば、ボイラーの出力管の圧力センサーの圧力値が制御盤上の表示器に表示される場合、“制御盤表示器01”などと登録します。"
+    },
+    "isHostedBy": {
+      "$ref": "../CommonParts.schema.json#/$defs/RelationshipAttributeDeviceOrBuildingComponent",
+      "title": "設置対象",
+      "description": "設備を別の設備や部位に設置する場合、設置対象の「設備(Device)」または「部位(BuildingComponent)」のIDを登録します。主にセンサーを設備に取り付ける事を想定しています。例えば温水ボイラーの温度を測るセンサーを取り付ける場合、センサーのこの項目に温水ボイラーの設備IDを登録します。"
     },
     "name": {
       "$ref": "../CommonParts.schema.json#/$defs/TextAttribute",
