@@ -125,7 +125,7 @@
         },
         {
           "$ref": "../CommonParts.schema.json#/$defs/ArrayAttributeText",
-          "description": "複数の構造を登録する必要がある場合は、リストで登録する。"
+          "description": "前項のText形式と、どちらか一つの形式で登録する。複数の構造を登録する必要がある場合は、リストで登録する。"
         }
       ],
       "title": "構造"
