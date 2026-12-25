@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://ppp-database.org/spec/parts/PostalAddress.schema.json",
+  "$id": "https://ppp-database.org/spec/parts/PostalAddress/",
   "title": "PostalAddress",
   "description": "住所を表すデータパーツ(schema.orgと互換性がある形式/グローバル標準形式)。https://ppp-database.org/spec/parts/PostalAddress/ 参照。属性名(address/registeredAddress等)は各モデル側で決め、title/descriptionも利用側で$refの兄弟キーとして指定する。PostalAddressRegistryはアドレスベースレジストリを用いた代替表現(参考情報として掲載のみ、データモデル側では未参照)。",
   "$defs": {

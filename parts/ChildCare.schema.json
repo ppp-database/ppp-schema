@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://ppp-database.org/spec/parts/ChildCare.schema.json",
+  "$id": "https://ppp-database.org/spec/parts/ChildCare/",
   "title": "ChildCare",
   "description": "子育て支援情報を表すデータパーツ。https://ppp-database.org/spec/parts/ChildCare/ 参照。属性名は各モデル側で決め、title/descriptionも利用側で$refの兄弟キーとして指定する。",
   "$defs": {

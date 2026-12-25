@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://ppp-database.org/spec/parts/OpeningHours.schema.json",
+  "$id": "https://ppp-database.org/spec/parts/OpeningHours/",
   "title": "OpeningHours",
   "description": "開館時間帯を表すデータパーツ。https://ppp-database.org/spec/parts/OpeningHours/ 参照。OpeningHoursValueはvalueの中身のみ(他の部品にネストする場合に使用)、OpeningHoursはtype+value丸ごと(トップレベル属性として使う場合に使用)。",
   "$defs": {

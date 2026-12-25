@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://ppp-database.org/spec/parts/Point.schema.json",
+  "$id": "https://ppp-database.org/spec/parts/Point/",
   "title": "Point",
   "description": "座標(点)を表すデータパーツ。https://ppp-database.org/spec/parts/Point/ 参照。PointValueはvalueのみ(他の部品にネストする場合に使用)、Pointはtype+value丸ごと(トップレベル属性として使う場合に使用)。属性名は各モデル側で決め、title/descriptionも利用側で$refの兄弟キーとして指定する。",
   "$defs": {

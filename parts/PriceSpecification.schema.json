@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://ppp-database.org/spec/parts/PriceSpecification.schema.json",
+  "$id": "https://ppp-database.org/spec/parts/PriceSpecification/",
   "title": "PriceSpecification",
   "description": "料金情報を表すデータパーツ。https://ppp-database.org/spec/parts/PriceSpecification/ 参照。PriceSpecificationValueはvalueのみ(他の部品にネストする場合に使用)、PriceSpecificationはtype+value丸ごと(トップレベル属性として使う場合に使用)。",
   "$defs": {

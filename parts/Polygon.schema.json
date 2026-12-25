@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://ppp-database.org/spec/parts/Polygon.schema.json",
+  "$id": "https://ppp-database.org/spec/parts/Polygon/",
   "title": "Polygon",
   "description": "座標(多角形)を表すデータパーツ。https://ppp-database.org/spec/parts/Polygon/ 参照。PolygonValueはvalueのみ(他の部品にネストする場合に使用)、Polygonはtype+value丸ごと(トップレベル属性として使う場合に使用)。属性名は各モデル側で決め、title/descriptionも利用側で$refの兄弟キーとして指定する。",
   "$defs": {
