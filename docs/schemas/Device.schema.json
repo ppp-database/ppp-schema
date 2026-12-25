@@ -2695,6 +2695,10 @@
     "type"
   ],
   "x-lookups": {
+    "isHostedBy": {
+      "Device": {},
+      "BuildingComponent": {}
+    },
     "refDeviceModel": {
       "DeviceModel": {}
     },
